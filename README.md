@@ -23,9 +23,7 @@ DevTools, or inspecting the client-side code.
 - Login attempts are rate-limited (10 per 15 minutes per IP) to slow down
   password guessing, and every attempt is logged to the `login_attempts`
   table.
-- `helmet` sets standard hardening HTTP headers; cookies are marked `Secure`
-  automatically once `NODE_ENV=production` (requires HTTPS — see below).
-
+helmet
 
 ## Project layout
 
