@@ -11,8 +11,7 @@ DevTools, or inspecting the client-side code.
 ## How the security actually works
 
 - Passwords are hashed with **bcrypt** (12 salt rounds) before they ever touch
-  the database — plaintext passwords are never stored, logged, or sent back
-  to the browser.
+  the database 
 - Logging in issues a **JWT session token inside an `httpOnly` cookie**. This
   means client-side JavaScript literally cannot read the token — opening
   DevTools and running `document.cookie` will not reveal it. Only the browser
