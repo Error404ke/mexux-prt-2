@@ -12,10 +12,7 @@ DevTools, or inspecting the client-side code.
 
 - Passwords are hashed with **bcrypt** (12 salt rounds) before they ever touch
   the database 
-- Logging in issues a **JWT session token inside an `httpOnly` cookie**. This
-  means client-side JavaScript literally cannot read the token — opening
-  DevTools and running `document.cookie` will not reveal it. Only the browser
-  network stack can send it, and only the server can verify it.
+- Logging in issues a **JWT session token inside an `httpOnly` cookie**.
 - Every protected API route re-checks the caller's role **on the server**
   using the token's signed contents — not anything the client claims. Editing
   the page's JavaScript, or calling the API directly with `curl`/Postman,
